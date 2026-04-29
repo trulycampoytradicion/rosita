@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Truly Campo y Tradición | Gorras Ganaderas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'agro-dark': '#2c3e50',
+                        'agro-olive': '#556b2f',
+                        'agro-earth': '#8b4513',
+                        'agro-cream': '#fdfaf5',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-pattern {
+            background-color: #2c3e50;
+            background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .card-zoom:hover img {
+            transform: scale(1.1);
+        }
+        .form-input {
+            @apply w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-agro-earth focus:ring-2 focus:ring-agro-earth/20 outline-none transition;
+        }
+    </style>
+</head>
+<body class="bg-agro-cream text-gray-800 font-sans">
+
+    <!-- Navegación -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-bold text-agro-earth tracking-tighter">TRULY</span>
+                    <span class="ml-2 text-sm font-medium text-agro-olive uppercase hidden sm:block">Campo y Tradición</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#inicio" class="text-gray-700 hover:text-agro-earth font-medium transition">Inicio</a>
+                    <a href="#catalogo" class="text-gray-700 hover:text-agro-earth font-medium transition">Catálogo</a>
+                    <a href="#nosotros" class="text-gray-700 hover:text-agro-earth font-medium transition">Nosotros</a>
+                    <a href="#contacto" class="text-gray-700 hover:text-agro-earth font-medium transition">Contacto</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-agro-dark p-2">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t px-4 py-4 space-y-2">
+            <a href="#inicio" class="block py-2 text-gray-700">Inicio</a>
+            <a href="#catalogo" class="block py-2 text-gray-700">Catálogo</a>
+            <a href="#nosotros" class="block py-2 text-gray-700">Nosotros</a>
+            <a href="#contacto" class="block py-2 text-gray-700">Contacto</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-pattern h-screen flex items-center justify-center text-center text-white px-4">
+        <div class="max-w-3xl">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">Tradición en cada fibra</h1>
+            <p class="text-xl md:text-2xl mb-8 text-gray-200">Las mejores gorras ganaderas y agro-industriales diseñadas para el trabajo duro y el estilo del campo.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#catalogo" class="bg-agro-earth hover:bg-orange-900 text-white px-8 py-4 rounded-full font-bold text-lg transition transform hover:scale-105 shadow-lg">Ver Catálogo</a>
+                <a href="#contacto" class="bg-agro-olive hover:bg-green-900 text-white px-8 py-4 rounded-full font-bold text-lg transition transform hover:scale-105 shadow-lg">Contactar Ahora</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Características -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+            <div>
+                <div class="w-16 h-16 bg-agro-cream rounded-full flex items-center justify-center mx-auto mb-4 text-agro-earth text-2xl shadow-inner">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Máxima Durabilidad</h3>
+                <p class="text-gray-600">Materiales resistentes al sol y al desgaste diario en el campo.</p>
+            </div>
+            <div>
+                <div class="w-16 h-16 bg-agro-cream rounded-full flex items-center justify-center mx-auto mb-4 text-agro-earth text-2xl shadow-inner">
+                    <i class="fas fa-hat-cowboy"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Estilo Tradicional</h3>
+                <p class="text-gray-600">Diseños que respetan nuestra esencia ganadera con un toque moderno.</p>
+            </div>
+            <div>
+                <div class="w-16 h-16 bg-agro-cream rounded-full flex items-center justify-center mx-auto mb-4 text-agro-earth text-2xl shadow-inner">
+                    <i class="fas fa-truck"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Envíos Seguros</h3>
+                <p class="text-gray-600">Llegamos a donde estés para que nunca te falte tu gorra Truly.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catálogo -->
+    <section id="catalogo" class="py-20 px-4 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-bold text-agro-dark mb-4">Nuestro Catálogo</h2>
+            <div class="w-24 h-1 bg-agro-earth mx-auto"></div>
+            <p class="mt-6 text-gray-600">Selección exclusiva de gorras para el sector agroindustrial.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Producto 1 -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden card-zoom group transition duration-300">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&q=80&w=600" alt="Gorra Ganadera" class="w-full h-full object-cover transition-transform duration-500">
+                    <span class="absolute top-4 left-4 bg-agro-olive text-white px-3 py-1 rounded-full text-xs font-bold uppercase">Popular</span>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-lg font-bold mb-2">Gorra "Master Ganadero"</h3>
+                    <p class="text-gray-500 text-sm mb-4">Malla transpirable y bordado de alta densidad.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-agro-earth font-bold text-xl">Consultar Precio</span>
+                        <button onclick="fillContactForm('Gorra Master Ganadero')" class="text-agro-olive hover:text-agro-dark transition">
+                            <i class="fab fa-whatsapp text-2xl"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden card-zoom group transition duration-300">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1572307480813-ceb0e59d8325?auto=format&fit=crop&q=80&w=600" alt="Gorra Agro" class="w-full h-full object-cover transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-lg font-bold mb-2">Gorra "Tradición Brown"</h3>
+                    <p class="text-gray-500 text-sm mb-4">Color tierra premium con visera reforzada.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-agro-earth font-bold text-xl">Consultar Precio</span>
+                        <button onclick="fillContactForm('Gorra Tradición Brown')" class="text-agro-olive hover:text-agro-dark transition">
+                            <i class="fab fa-whatsapp text-2xl"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 3 -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden card-zoom group transition duration-300">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1596455607563-ad61d3f729da?auto=format&fit=crop&q=80&w=600" alt="Gorra Camuflada" class="w-full h-full object-cover transition-transform duration-500">
+                    <span class="absolute top-4 left-4 bg-agro-earth text-white px-3 py-1 rounded-full text-xs font-bold uppercase">Nuevo</span>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-lg font-bold mb-2">Gorra "Agro Forest"</h3>
+                    <p class="text-gray-500 text-sm mb-4">Diseño camuflado ideal para largas jornadas.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-agro-earth font-bold text-xl">Consultar Precio</span>
+                        <button onclick="fillContactForm('Gorra Agro Forest')" class="text-agro-olive hover:text-agro-dark transition">
+                            <i class="fab fa-whatsapp text-2xl"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 4 -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden card-zoom group transition duration-300">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1556306535-0f09a537f0a3?auto=format&fit=crop&q=80&w=600" alt="Gorra Estilo" class="w-full h-full object-cover transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-lg font-bold mb-2">Gorra "Truly Classic"</h3>
+                    <p class="text-gray-500 text-sm mb-4">Nuestra gorra insignia de algodón peinado.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-agro-earth font-bold text-xl">Consultar Precio</span>
+                        <button onclick="fillContactForm('Gorra Truly Classic')" class="text-agro-olive hover:text-agro-dark transition">
+                            <i class="fab fa-whatsapp text-2xl"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Nosotros -->
+    <section id="nosotros" class="py-20 bg-agro-dark text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center gap-12">
+            <div class="w-full md:w-1/2 relative">
+                <div class="border-4 border-agro-earth absolute -top-4 -left-4 w-full h-full"></div>
+                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=800" alt="Rosita Antiare" class="relative z-10 w-full h-[500px] object-cover grayscale hover:grayscale-0 transition duration-500">
+            </div>
+            <div class="w-full md:w-1/2">
+                <h2 class="text-4xl font-bold mb-6 italic text-agro-earth">Nuestra Historia</h2>
+                <h3 class="text-2xl font-semibold mb-4">Liderado por Rosita Antiare</h3>
+                <p class="text-gray-300 text-lg leading-relaxed mb-6">
+                    "Truly Campo y Tradición" nació del amor profundo por nuestras raíces. No solo vendemos accesorios; entregamos una pieza de nuestra cultura ganadera en cada envío.
+                </p>
+                <p class="text-gray-300 text-lg leading-relaxed">
+                    Nuestras gorras son elegidas cuidadosamente para resistir el clima más exigente, brindando comodidad y el orgullo de pertenecer al sector que mueve al país.
+                </p>
+                <div class="mt-8 flex items-center space-x-4">
+                    <div class="h-px bg-agro-earth w-12"></div>
+                    <span class="font-bold tracking-widest uppercase">Tradición Viva</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto & Formulario -->
+    <section id="contacto" class="py-20 px-4 bg-agro-cream">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-agro-dark mb-4">Contáctanos</h2>
+                <p class="text-gray-600">Completa el formulario y te responderemos de inmediato por WhatsApp</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+                <!-- Formulario -->
+                <div class="bg-white p-8 rounded-3xl shadow-xl border border-agro-earth/10">
+                    <form id="whatsappForm" class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-2">Tu Nombre completo</label>
+                            <input type="text" id="form-name" placeholder="Ej. Juan Pérez" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-agro-earth focus:ring-2 focus:ring-agro-earth/20 outline-none transition" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-2">Producto de interés</label>
+                            <select id="form-product" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-agro-earth focus:ring-2 focus:ring-agro-earth/20 outline-none transition bg-white">
+                                <option value="Consulta General">Consulta General</option>
+                                <option value="Gorra Master Ganadero">Gorra Master Ganadero</option>
+                                <option value="Gorra Tradición Brown">Gorra Tradición Brown</option>
+                                <option value="Gorra Agro Forest">Gorra Agro Forest</option>
+                                <option value="Gorra Truly Classic">Gorra Truly Classic</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-2">Mensaje o Consulta</label>
+                            <textarea id="form-message" rows="4" placeholder="Cuéntanos qué necesitas..." class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-agro-earth focus:ring-2 focus:ring-agro-earth/20 outline-none transition" required></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-agro-olive hover:bg-green-800 text-white font-bold py-4 rounded-xl transition flex items-center justify-center space-x-2">
+                            <i class="fab fa-whatsapp text-xl"></i>
+                            <span>Enviar a WhatsApp</span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Info y Redes -->
+                <div class="space-y-8">
+                    <div class="bg-agro-dark p-8 rounded-3xl text-white shadow-xl">
+                        <h3 class="text-2xl font-bold mb-6 text-agro-earth">Información de Contacto</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-4">
+                                <div class="w-10 h-10 bg-agro-earth rounded-full flex items-center justify-center">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <span>+591 73979155</span>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <div class="w-10 h-10 bg-agro-earth rounded-full flex items-center justify-center">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <span>Rosita Antiare</span>
+                            </div>
+                        </div>
+
+                        <div class="mt-8 pt-8 border-t border-white/10">
+                            <h4 class="font-bold mb-4">Síguenos en redes:</h4>
+                            <div class="flex flex-wrap gap-4">
+                                <a href="https://facebook.com/truly campo y tradicion" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-agro-earth transition"><i class="fab fa-facebook-f"></i></a>
+                                <a href="https://tiktok.com/@truly campo y tradicion" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-agro-earth transition"><i class="fab fa-tiktok"></i></a>
+                                <a href="https://instagram.com/truly campo y tradicion" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-agro-earth transition"><i class="fab fa-instagram"></i></a>
+                                <a href="https://youtube.com/truly campo y tradicion" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-agro-earth transition"><i class="fab fa-youtube"></i></a>
+                                <a href="https://github.com/truly campo y tradicion" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-agro-earth transition"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-3xl border border-dashed border-agro-earth/30 flex items-center space-x-4">
+                        <div class="text-4xl text-agro-earth">
+                            <i class="fas fa-truck-moving"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Envíos a todo el país</h4>
+                            <p class="text-sm text-gray-500">Consulta por tarifas y tiempos de entrega.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white py-12 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div class="flex items-center justify-center mb-6">
+                <span class="text-xl font-bold text-agro-earth uppercase tracking-widest">Truly Campo y Tradición</span>
+            </div>
+            <p class="text-gray-500 text-sm">© <span id="year"></span> Todos los derechos reservados. | Diseñado para Rosita Antiare.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/59173979155" target="_blank" class="fixed bottom-6 right-6 bg-[#25D366] text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-2xl z-[100] transition transform hover:scale-110 active:scale-95 animate-bounce">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Actualizar año en footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-button');
+        const menu = document.getElementById('mobile-menu');
+        
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Cerrar menú al hacer click en un link
+        const navLinks = menu.querySelectorAll('a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Función para llenar el formulario desde el catálogo
+        function fillContactForm(productName) {
+            document.getElementById('form-product').value = productName;
+            document.getElementById('contacto').scrollIntoView({ behavior: 'smooth' });
+            document.getElementById('form-name').focus();
+        }
+
+        // Lógica de envío a WhatsApp
+        document.getElementById('whatsappForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('form-name').value;
+            const product = document.getElementById('form-product').value;
+            const message = document.getElementById('form-message').value;
+            const phone = "59173979155";
+            
+            const text = `Hola *Truly Campo y Tradición*, mi nombre es *${name}*.\n\nEstoy interesado en: *${product}*.\n\nConsulta: ${message}`;
+            const encodedText = encodeURIComponent(text);
+            const whatsappUrl = `https://wa.me/${phone}?text=${encodedText}`;
+            
+            window.open(whatsappUrl, '_blank');
+        });
+    </script>
+</body>
+</html>
